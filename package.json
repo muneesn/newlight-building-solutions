@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "node scripts/prepare-public.mjs && vinext dev",
     "build": "node scripts/prepare-public.mjs && vinext build && node scripts/finalize-dist.mjs",
+    "build:pages": "node scripts/prepare-pages.mjs",
     "start": "vinext start"
   },
   "dependencies": {
